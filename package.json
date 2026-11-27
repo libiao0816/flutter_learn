@@ -1,0 +1,25 @@
+{
+  "name": "flutter_test_1",
+  "private": true,
+  "description": "仅用于在 IDE 的 NPM 脚本面板中点击执行 Flutter 常用命令，Flutter 构建会忽略此文件",
+  "scripts": {
+    "get": "flutter pub get",
+    "clean": "flutter clean && flutter pub get",
+    "run": "flutter run",
+    "sim": "xcrun simctl bootstatus 4B8B5F72-62E4-4C1D-9EF4-96C7AA5BC7A4 -b && open -b com.apple.dt.Devices",
+    "run:ios": "xcrun simctl bootstatus 4B8B5F72-62E4-4C1D-9EF4-96C7AA5BC7A4 -b && open -b com.apple.dt.Devices && flutter run -d 4B8B5F72",
+    "devices": "flutter devices",
+    "apk": "flutter build apk --release",
+    "appbundle": "flutter build appbundle --release",
+    "ios": "flutter build ios --release --no-codesign",
+    "ipa": "flutter build ipa --release",
+    "web": "flutter build web --release",
+    "gen": "dart run build_runner build --delete-conflicting-outputs",
+    "analyze": "flutter analyze",
+    "test": "flutter test",
+    "format": "dart format lib test",
+    "outdated": "flutter pub outdated",
+    "upgrade": "flutter pub upgrade",
+    "doctor": "flutter doctor -v"
+  }
+}
