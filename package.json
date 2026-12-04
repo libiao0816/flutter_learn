@@ -6,6 +6,7 @@
     "get": "flutter pub get",
     "clean": "flutter clean && flutter pub get",
     "run": "flutter run",
+    "run:web": "flutter run -d chrome",
     "sim": "xcrun simctl bootstatus 4B8B5F72-62E4-4C1D-9EF4-96C7AA5BC7A4 -b && open -b com.apple.dt.Devices",
     "run:ios": "xcrun simctl bootstatus 4B8B5F72-62E4-4C1D-9EF4-96C7AA5BC7A4 -b && open -b com.apple.dt.Devices && flutter run -d 4B8B5F72",
     "devices": "flutter devices",
